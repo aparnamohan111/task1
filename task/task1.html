@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Arial, sans-serif;
+        }
+        nav {
+      background-color: white;
+      color: rgb(0, 0, 0);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 3rem;
+       }
+       
+       ul{     
+        list-style: none;
+        display: flex;
+        gap:2rem;
+       }
+
+       .BAG {
+      background-image: url('https://images.pexels.com/photos/5124894/pexels-photo-5124894.jpeg'); 
+      background-size: cover;     
+      background-position: center; 
+      background-repeat: no-repeat; 
+      height: 50vh; 
+      display: flex;
+      color: rgb(255, 255, 255); 
+      align-items: center;
+      padding-left: 100px;
+      }
+    
+        .sidebar {
+    width: 260px;
+    background: #faf2e8;      
+    padding: 20px;
+    color: #000000;
+    height: 112vh;
+    }
+
+       .sidebar h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #115f05;
+    padding-bottom: 8px;
+    color: #115f05;
+    }
+
+        .sidebar a {
+    display: block;
+    color: #000000;
+    text-decoration: none;
+    padding: 10px 0;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(200, 167, 35, 0.15);
+    }
+
+        .content1 {
+    margin-left: 50px;
+    gap: 50px;
+    padding: 20px;
+    display: flex;
+    }
+        .content img{
+    width: 350px;
+    height: 250px;
+    }
+        .bags{
+    display: flex;
+    }
+        .text {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px #000;
+    } 
+        .new{
+    display: flex;
+    gap: 50px;
+    padding-left: 100px;
+    }
+        
+    .view-btn {
+    color: #000000;
+    font-size: 20px;      
+    font-weight: 100;     
+    padding: 8px 20px ;
+    cursor: pointer;
+    letter-spacing: 1px;
+    margin: 0 auto;
+    display: block;
+    
+    }
+
+        .view-btn:hover {
+    background: #333;
+    transform: scale(1.05);
+    }
+
+        .map {
+  background-image: url('https://images.pexels.com/photos/7634436/pexels-photo-7634436.jpeg'); 
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat; 
+  height: 100vh; 
+  display: flex;
+  justify-content: center;
+    color: black; 
+    }
+
+       .navbar {
+    background: #faf2e8;      
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    
+    }
+
+        .navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;                
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    }
+
+        .navbar ul li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-weight: 400;
+    }
+
+        .navbar span {
+    color: #000;
+    font-size: 18px;
+    }
+
+        .logo {
+    height: 55px;            
+    }
+
+    .end{
+         display: flex;
+         gap: 5rem;
+         padding-left:10px ;
+
+
+    }
+    </style>
+</head>
+<body>
+    <nav>
+    <img src="images/logo.png" class="logo" alt="" style="max-width:100%; height: 100px;">
+            <ul>
+               <li>HOME</li>
+               <li>ABOUT US</li>
+               <li>PRODUCTS</li>
+               <li>NEW ARRIVALS</li>
+               <li>DEALER SECTOR</li>
+               <li>CONTACT</li>
+               <button style="width: 150px;height: 50px; font-weight: bold;">DEALER LOGIN</button>
+            </ul>
+    </nav>
+
+    <div class="BAG">
+        <h1>SUSTAINABLE <br>JUTE & ECO BAGS</h1>
+        
+    </div>
+
+    <div class="bags">
+        <div class="sidebar">
+            <h3>PRODUCT CATEGORIES</h3>
+            <a href="#">JUDE BAG</a>
+            <a href="#">JUCO BAG</a>
+            <a href="#">CANVAS/JUTE BAG</a>
+            <a href="#">COTTON BAGS - 120 GSM</a>
+            <a href="#">COTTON BAGS 135 GSM </a>
+            <a href="#">COTTON BAGS - 150 GSM</a>
+            <a href="#">COTTON BAGS 220 GSM / 235 GSM </a>
+            <a href="#">350 GSM COTTON TOTE BAGS/ BEACH BAGS</a>
+            <a href="#">600 GSM CANVAS LEATHER COMBINATIONS </a>
+            <a href="#">COTTON / JUDE STRING BAGS</a>
+            <a href="#">600 GSM CANVAS LEATHER COMBINATIONS</a>
+            <a href="#">JUTE WINE / BOTTLE BAGS </a>
+            <a href="#">JUDE / JUDE BAGS WITH CANE HANDLES</a>
+            <a href="#">COTTON BAGS 260 GSM  </a>
+            <a href="#">COTTON BAGS - 310 GSM</a>
+        </div>
+    
+        <div class="content">
+            
+            <div class="content1">
+                <img src="https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg" alt="" >
+                <img src="https://images.pexels.com/photos/157888/fashion-glasses-go-pro-female-157888.jpeg" alt="">
+                <img src="https://images.pexels.com/photos/1936848/pexels-photo-1936848.jpeg" alt="">
+            </div>
+            
+            <div class="content1">
+                <img src="https://images.pexels.com/photos/3908800/pexels-photo-3908800.jpeg" alt="" >
+                <img src="https://images.pexels.com/photos/167703/pexels-photo-167703.jpeg" alt="">
+                <img src="https://images.pexels.com/photos/2452408/pexels-photo-2452408.jpeg" alt="">
+            </div>
+        
+            <div class="content1">
+                <img src="https://images.pexels.com/photos/1666067/pexels-photo-1666067.jpeg" alt="" >
+                <img src="https://images.pexels.com/photos/1460838/pexels-photo-1460838.jpeg" alt="">
+                <img src="https://images.pexels.com/photos/2977304/pexels-photo-2977304.jpeg" alt="">
+            </div>
+        </div>
+    </div>
+    
+    <div style="padding-bottom: 20px;">
+        <h2 style="text-align: center;">NEW ARRIVALS</h2>
+    <div class="new">
+        <div class="new1">
+            <img src="https://images.pexels.com/photos/1936848/pexels-photo-1936848.jpeg" alt="" width="300px" height="300px">
+            <h3 style="text-align: center;"  >code : 305 <hr> more details</h3>
+        </div>
+        
+        <div class="new1">
+            <img src="https://images.pexels.com/photos/2452345/pexels-photo-2452345.jpeg" alt="" width="300px" height="300px">
+            <h3 style="text-align: center;" >code : 386 <hr> more details</h3>
+        </div>
+        
+        <div class="new1">
+            <img src="https://images.pexels.com/photos/2393813/pexels-photo-2393813.jpeg" alt="" width="300px" height="300px">
+            <h3 style="text-align: center;" >code : 387 <hr> more details</h3>
+        </div>
+        
+        <div class="new1">
+            <img src="https://images.pexels.com/photos/3908800/pexels-photo-3908800.jpeg" alt="" width="300px" height="300px">
+            <h3 style="text-align: center;" >code : 875 <hr> more details</h3>
+        </div>
+    </div>
+    <button class="view-btn">VIEW MORE</button>
+    </div>
+        
+    
+    <div style="background-color: rgb(202, 201, 196);padding: 20px;">
+        <h1 style="padding-left: 200px;">EVENTS</h1>
+        <div class="events" style="display: flex;gap: 100px;padding-left: 200px;">
+        <div class="event">
+            <img src="https://images.pexels.com/photos/2608512/pexels-photo-2608512.jpeg" alt="" width="300px" height="300px">
+            <h2>Events Name and place hold- <br>ing text</h2>
+        </div>
+        <div class="event">
+            <img src="https://images.pexels.com/photos/1709003/pexels-photo-1709003.jpeg" alt="" width="300px" height="300px">
+            <h2>Events Name and place hold- <br>ing text</h2>
+        </div>
+        <div class="event">
+            <img src="https://images.pexels.com/photos/1157557/pexels-photo-1157557.jpeg" alt="" width="300px" height="300px">
+            <h2>Events Name and place hold- <br>ing text</h2>
+        </div>
+    </div>
+    <button class="view-btn">EXPLORE ALL >></button>    
+    </div>
+    
+    <div class="map">
+       <h1 style="text-align: center;">Dealers World Map</h1>
+    </div>
+    
+    <div style="background-color:#faf2e8 ;">
+        <div class="navbar">
+            <ul>
+                <li><a href="#"><span style="color: #115f05;">Home</span></a></li>
+                <span>/</span>
+                <li><a href="#">About Us</a></li>
+                <span>/</span>
+                <li><a href="#">New Arrivals</a></li>
+                <span>/</span>
+                <li><a href="#">Dealer Selector</a></li>
+                <span>/</span>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <img src="images/logo.png" class="logo" alt="" style="max-width:100%; height: 150px;">
+
+        </div>
+        <hr>
+        <h4 style="color: #157406;padding-left: 50px;">PRODUCT CATEGORIES</h4>
+        <div class="end" style="padding-left: 100px;">
+            <div>
+                <p>> JUDE BAG</p>
+                <p>> JUCO BAG</p>
+                <p>> CANVAS/JUTE BAG</p>
+                <p>> JUDE / JUDE BAGS WITH CANE <br> HANDLES</p>
+                <p>> COTTON BAGS 260 GSM </p>
+                <p>> COTTON BAGS - 310 GSM</p>
+            </div>
+            <div>
+                <p>> COTTON / JUDE STRING BAGS</p>
+                <p>> COTTON BAGS 120 GSM </p>
+                <p>> COTTON BAGS - 135 GSM</p>
+            </div>    
+            <div>
+                <p>> COTTON BAGS - 150 GSM</p>
+                <p>> COTTON BAGS 220/235 GSM </p>
+                <p>> 350 GSM COTTON TOTE BAGS/ <br>BEACH BAGS</p>
+            </div>
+            <div>
+                <p>> 600 GSM CANVAS LEATHER <BR> COMBINATIONS</p>
+                <p>> COTTON POUCH </p>
+                <p>> JUTE WINE / BOTTLE BAGS</p>
+            </div>    
+            <p>Social Media Link <br>
+            <i class="fa-brands fa-facebook" style="color: #000000;"></i>
+            <i class="fa-brands fa-square-instagram" style="color: #000000;"></i></p>
+        </div>
+    <hr>
+    <p style="background-color:#faf2e8;">copyright @ 2025 www.shamsnaturals.com. All rights reserved</p>
+</body>
+</html>
